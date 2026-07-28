@@ -1,0 +1,20 @@
+# === SECRETS — inko kabhi commit nahi karna ===
+.env
+.streamlit/secrets.toml
+
+# === Generated data — ingest.py se dobara ban jata hai ===
+chroma_db/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# === OS / Editor ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
